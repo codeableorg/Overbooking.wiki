@@ -1,9 +1,9 @@
 ```markdown
 **Asistentes**
 
-- Cristian
-- Frank
-- Lían
+- Paul
+- Valeria
+- Christopher
 
 **¿Qué fue bien?**
 
