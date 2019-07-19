@@ -7,3 +7,4 @@
 - [Daily Standup 2019/07/16](https://github.com/codeableorg/Overbooking/wiki/Daily-Standup-2019-07-16)
 - [Daily Standup 2019/07/17](https://github.com/codeableorg/Overbooking/wiki/Daily-Standup-2019-07-17)
 - [Daily Standup 2019/07/18](https://github.com/codeableorg/Overbooking/wiki/Daily-Standup-2019-07-18)
+- [Daily Standup 2019/07/19](https://github.com/codeableorg/Overbooking/wiki/Daily-Standup-2019-07-19)
