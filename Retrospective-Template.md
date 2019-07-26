@@ -12,4 +12,8 @@
 **¿Qué se puede mejorar?**
 
 - 
+
+**¿Qué deberíamos mantener?**
+
+- 
 ```
