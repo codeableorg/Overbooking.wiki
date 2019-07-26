@@ -5,3 +5,4 @@ Welcome to the Overbooking wiki!
 - Retrospective Notes
   - [Retrospective Week 1](https://github.com/codeableorg/Overbooking/wiki/Retrospective-Week-1)
   - [Retrospective Week 2](https://github.com/codeableorg/Overbooking/wiki/Retrospective-Week-2)
+  - [Retrospective Week 3](https://github.com/codeableorg/Overbooking/wiki/Retrospective-Week-3)
